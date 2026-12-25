@@ -1,0 +1,924 @@
+{
+  "meta": {
+    "fuente": "PVGIS 5.3, Joint Research Centre de la Comisión Europea",
+    "parametros": "1 kWp, 14 % de pérdidas, inclinación 30 grados, orientación sur",
+    "radiacion": "PVGIS-SARAH3",
+    "periodo": "2005 a 2023",
+    "fecha_consulta": "2026-12-18",
+    "aviso": "No incluye la sombra de edificios vecinos"
+  },
+  "municipios": {
+    "madrid": {
+      "kwh_kwp": 1607,
+      "irradiacion_kwh_m2": 2083,
+      "enero_kwh": 102,
+      "julio_kwh": 173
+    },
+    "barcelona": {
+      "kwh_kwp": 1559,
+      "irradiacion_kwh_m2": 1963,
+      "enero_kwh": 101,
+      "julio_kwh": 168
+    },
+    "valencia": {
+      "kwh_kwp": 1622,
+      "irradiacion_kwh_m2": 2079,
+      "enero_kwh": 110,
+      "julio_kwh": 168
+    },
+    "zaragoza": {
+      "kwh_kwp": 1616,
+      "irradiacion_kwh_m2": 2054,
+      "enero_kwh": 98,
+      "julio_kwh": 173
+    },
+    "sevilla": {
+      "kwh_kwp": 1667,
+      "irradiacion_kwh_m2": 2196,
+      "enero_kwh": 116,
+      "julio_kwh": 169
+    },
+    "malaga": {
+      "kwh_kwp": 1695,
+      "irradiacion_kwh_m2": 2176,
+      "enero_kwh": 118,
+      "julio_kwh": 171
+    },
+    "murcia": {
+      "kwh_kwp": 1624,
+      "irradiacion_kwh_m2": 2103,
+      "enero_kwh": 115,
+      "julio_kwh": 166
+    },
+    "palma": {
+      "kwh_kwp": 1592,
+      "irradiacion_kwh_m2": 2043,
+      "enero_kwh": 101,
+      "julio_kwh": 168
+    },
+    "las-palmas-de-gran-canaria": {
+      "kwh_kwp": 1585,
+      "irradiacion_kwh_m2": 2009,
+      "enero_kwh": 115,
+      "julio_kwh": 136
+    },
+    "alicante": {
+      "kwh_kwp": 1656,
+      "irradiacion_kwh_m2": 2118,
+      "enero_kwh": 113,
+      "julio_kwh": 171
+    },
+    "bilbao": {
+      "kwh_kwp": 1164,
+      "irradiacion_kwh_m2": 1473,
+      "enero_kwh": 60,
+      "julio_kwh": 126
+    },
+    "cordoba": {
+      "kwh_kwp": 1645,
+      "irradiacion_kwh_m2": 2169,
+      "enero_kwh": 110,
+      "julio_kwh": 170
+    },
+    "valladolid": {
+      "kwh_kwp": 1547,
+      "irradiacion_kwh_m2": 1979,
+      "enero_kwh": 80,
+      "julio_kwh": 174
+    },
+    "hospitalet-de-llobregat": {
+      "kwh_kwp": 1584,
+      "irradiacion_kwh_m2": 1994,
+      "enero_kwh": 103,
+      "julio_kwh": 169
+    },
+    "vigo": {
+      "kwh_kwp": 1390,
+      "irradiacion_kwh_m2": 1755,
+      "enero_kwh": 74,
+      "julio_kwh": 161
+    },
+    "gijon": {
+      "kwh_kwp": 1172,
+      "irradiacion_kwh_m2": 1471,
+      "enero_kwh": 63,
+      "julio_kwh": 121
+    },
+    "vitoria-gasteiz": {
+      "kwh_kwp": 1284,
+      "irradiacion_kwh_m2": 1620,
+      "enero_kwh": 65,
+      "julio_kwh": 149
+    },
+    "a-coruna": {
+      "kwh_kwp": 1279,
+      "irradiacion_kwh_m2": 1597,
+      "enero_kwh": 62,
+      "julio_kwh": 149
+    },
+    "elche": {
+      "kwh_kwp": 1678,
+      "irradiacion_kwh_m2": 2160,
+      "enero_kwh": 114,
+      "julio_kwh": 171
+    },
+    "granada": {
+      "kwh_kwp": 1668,
+      "irradiacion_kwh_m2": 2171,
+      "enero_kwh": 116,
+      "julio_kwh": 171
+    },
+    "terrassa": {
+      "kwh_kwp": 1570,
+      "irradiacion_kwh_m2": 2003,
+      "enero_kwh": 108,
+      "julio_kwh": 164
+    },
+    "badalona": {
+      "kwh_kwp": 1550,
+      "irradiacion_kwh_m2": 1976,
+      "enero_kwh": 100,
+      "julio_kwh": 165
+    },
+    "sabadell": {
+      "kwh_kwp": 1575,
+      "irradiacion_kwh_m2": 2010,
+      "enero_kwh": 106,
+      "julio_kwh": 166
+    },
+    "oviedo": {
+      "kwh_kwp": 1204,
+      "irradiacion_kwh_m2": 1521,
+      "enero_kwh": 70,
+      "julio_kwh": 123
+    },
+    "cartagena": {
+      "kwh_kwp": 1682,
+      "irradiacion_kwh_m2": 2167,
+      "enero_kwh": 116,
+      "julio_kwh": 171
+    },
+    "mostoles": {
+      "kwh_kwp": 1633,
+      "irradiacion_kwh_m2": 2112,
+      "enero_kwh": 102,
+      "julio_kwh": 174
+    },
+    "jerez-de-la-frontera": {
+      "kwh_kwp": 1714,
+      "irradiacion_kwh_m2": 2216,
+      "enero_kwh": 116,
+      "julio_kwh": 175
+    },
+    "santa-cruz-de-tenerife": {
+      "kwh_kwp": 1763,
+      "irradiacion_kwh_m2": 2230,
+      "enero_kwh": 124,
+      "julio_kwh": 173
+    },
+    "pamplona": {
+      "kwh_kwp": 1421,
+      "irradiacion_kwh_m2": 1788,
+      "enero_kwh": 74,
+      "julio_kwh": 166
+    },
+    "almeria": {
+      "kwh_kwp": 1717,
+      "irradiacion_kwh_m2": 2173,
+      "enero_kwh": 116,
+      "julio_kwh": 171
+    },
+    "alcala-de-henares": {
+      "kwh_kwp": 1606,
+      "irradiacion_kwh_m2": 2070,
+      "enero_kwh": 99,
+      "julio_kwh": 174
+    },
+    "leganes": {
+      "kwh_kwp": 1635,
+      "irradiacion_kwh_m2": 2116,
+      "enero_kwh": 103,
+      "julio_kwh": 174
+    },
+    "getafe": {
+      "kwh_kwp": 1628,
+      "irradiacion_kwh_m2": 2107,
+      "enero_kwh": 102,
+      "julio_kwh": 174
+    },
+    "fuenlabrada": {
+      "kwh_kwp": 1636,
+      "irradiacion_kwh_m2": 2117,
+      "enero_kwh": 102,
+      "julio_kwh": 174
+    },
+    "san-sebastian": {
+      "kwh_kwp": 1170,
+      "irradiacion_kwh_m2": 1467,
+      "enero_kwh": 59,
+      "julio_kwh": 126
+    },
+    "castellon-de-la-plana": {
+      "kwh_kwp": 1606,
+      "irradiacion_kwh_m2": 2063,
+      "enero_kwh": 106,
+      "julio_kwh": 166
+    },
+    "burgos": {
+      "kwh_kwp": 1442,
+      "irradiacion_kwh_m2": 1814,
+      "enero_kwh": 72,
+      "julio_kwh": 174
+    },
+    "santander": {
+      "kwh_kwp": 1203,
+      "irradiacion_kwh_m2": 1529,
+      "enero_kwh": 60,
+      "julio_kwh": 131
+    },
+    "albacete": {
+      "kwh_kwp": 1649,
+      "irradiacion_kwh_m2": 2119,
+      "enero_kwh": 109,
+      "julio_kwh": 172
+    },
+    "san-cristobal-de-la-laguna": {
+      "kwh_kwp": 1771,
+      "irradiacion_kwh_m2": 2231,
+      "enero_kwh": 126,
+      "julio_kwh": 172
+    },
+    "marbella": {
+      "kwh_kwp": 1688,
+      "irradiacion_kwh_m2": 2166,
+      "enero_kwh": 114,
+      "julio_kwh": 175
+    },
+    "logrono": {
+      "kwh_kwp": 1423,
+      "irradiacion_kwh_m2": 1805,
+      "enero_kwh": 79,
+      "julio_kwh": 163
+    },
+    "badajoz": {
+      "kwh_kwp": 1604,
+      "irradiacion_kwh_m2": 2099,
+      "enero_kwh": 100,
+      "julio_kwh": 173
+    },
+    "lleida": {
+      "kwh_kwp": 1577,
+      "irradiacion_kwh_m2": 2035,
+      "enero_kwh": 87,
+      "julio_kwh": 169
+    },
+    "salamanca": {
+      "kwh_kwp": 1581,
+      "irradiacion_kwh_m2": 2016,
+      "enero_kwh": 89,
+      "julio_kwh": 175
+    },
+    "torrejon-de-ardoz": {
+      "kwh_kwp": 1617,
+      "irradiacion_kwh_m2": 2091,
+      "enero_kwh": 101,
+      "julio_kwh": 175
+    },
+    "tarragona": {
+      "kwh_kwp": 1570,
+      "irradiacion_kwh_m2": 2010,
+      "enero_kwh": 105,
+      "julio_kwh": 164
+    },
+    "dos-hermanas": {
+      "kwh_kwp": 1670,
+      "irradiacion_kwh_m2": 2199,
+      "enero_kwh": 115,
+      "julio_kwh": 170
+    },
+    "huelva": {
+      "kwh_kwp": 1696,
+      "irradiacion_kwh_m2": 2203,
+      "enero_kwh": 114,
+      "julio_kwh": 174
+    },
+    "mataro": {
+      "kwh_kwp": 1548,
+      "irradiacion_kwh_m2": 1951,
+      "enero_kwh": 99,
+      "julio_kwh": 167
+    },
+    "algeciras": {
+      "kwh_kwp": 1619,
+      "irradiacion_kwh_m2": 2057,
+      "enero_kwh": 104,
+      "julio_kwh": 173
+    },
+    "leon": {
+      "kwh_kwp": 1549,
+      "irradiacion_kwh_m2": 1972,
+      "enero_kwh": 83,
+      "julio_kwh": 174
+    },
+    "santa-coloma-de-gramenet": {
+      "kwh_kwp": 1556,
+      "irradiacion_kwh_m2": 1983,
+      "enero_kwh": 103,
+      "julio_kwh": 165
+    },
+    "roquetas-de-mar": {
+      "kwh_kwp": 1726,
+      "irradiacion_kwh_m2": 2178,
+      "enero_kwh": 118,
+      "julio_kwh": 171
+    },
+    "reus": {
+      "kwh_kwp": 1586,
+      "irradiacion_kwh_m2": 2022,
+      "enero_kwh": 109,
+      "julio_kwh": 164
+    },
+    "jaen": {
+      "kwh_kwp": 1655,
+      "irradiacion_kwh_m2": 2148,
+      "enero_kwh": 110,
+      "julio_kwh": 172
+    },
+    "cadiz": {
+      "kwh_kwp": 1704,
+      "irradiacion_kwh_m2": 2181,
+      "enero_kwh": 114,
+      "julio_kwh": 175
+    },
+    "girona": {
+      "kwh_kwp": 1452,
+      "irradiacion_kwh_m2": 1855,
+      "enero_kwh": 97,
+      "julio_kwh": 152
+    },
+    "ourense": {
+      "kwh_kwp": 1348,
+      "irradiacion_kwh_m2": 1722,
+      "enero_kwh": 68,
+      "julio_kwh": 160
+    },
+    "telde": {
+      "kwh_kwp": 1739,
+      "irradiacion_kwh_m2": 2209,
+      "enero_kwh": 127,
+      "julio_kwh": 163
+    },
+    "torrevieja": {
+      "kwh_kwp": 1621,
+      "irradiacion_kwh_m2": 2095,
+      "enero_kwh": 110,
+      "julio_kwh": 167
+    },
+    "barakaldo": {
+      "kwh_kwp": 1166,
+      "irradiacion_kwh_m2": 1474,
+      "enero_kwh": 60,
+      "julio_kwh": 125
+    },
+    "santiago-de-compostela": {
+      "kwh_kwp": 1288,
+      "irradiacion_kwh_m2": 1627,
+      "enero_kwh": 66,
+      "julio_kwh": 148
+    },
+    "lugo": {
+      "kwh_kwp": 1305,
+      "irradiacion_kwh_m2": 1645,
+      "enero_kwh": 64,
+      "julio_kwh": 155
+    },
+    "lorca": {
+      "kwh_kwp": 1686,
+      "irradiacion_kwh_m2": 2172,
+      "enero_kwh": 119,
+      "julio_kwh": 171
+    },
+    "caceres": {
+      "kwh_kwp": 1611,
+      "irradiacion_kwh_m2": 2097,
+      "enero_kwh": 102,
+      "julio_kwh": 173
+    },
+    "mijas": {
+      "kwh_kwp": 1695,
+      "irradiacion_kwh_m2": 2163,
+      "enero_kwh": 114,
+      "julio_kwh": 174
+    },
+    "el-ejido": {
+      "kwh_kwp": 1758,
+      "irradiacion_kwh_m2": 2219,
+      "enero_kwh": 121,
+      "julio_kwh": 173
+    },
+    "torrent": {
+      "kwh_kwp": 1617,
+      "irradiacion_kwh_m2": 2093,
+      "enero_kwh": 113,
+      "julio_kwh": 165
+    },
+    "san-fernando": {
+      "kwh_kwp": 1721,
+      "irradiacion_kwh_m2": 2189,
+      "enero_kwh": 117,
+      "julio_kwh": 175
+    },
+    "chiclana-de-la-frontera": {
+      "kwh_kwp": 1726,
+      "irradiacion_kwh_m2": 2200,
+      "enero_kwh": 117,
+      "julio_kwh": 177
+    },
+    "el-puerto-de-santa-maria": {
+      "kwh_kwp": 1729,
+      "irradiacion_kwh_m2": 2200,
+      "enero_kwh": 117,
+      "julio_kwh": 176
+    },
+    "arona": {
+      "kwh_kwp": 1602,
+      "irradiacion_kwh_m2": 2073,
+      "enero_kwh": 125,
+      "julio_kwh": 160
+    },
+    "velez-malaga": {
+      "kwh_kwp": 1718,
+      "irradiacion_kwh_m2": 2181,
+      "enero_kwh": 119,
+      "julio_kwh": 172
+    },
+    "toledo": {
+      "kwh_kwp": 1627,
+      "irradiacion_kwh_m2": 2101,
+      "enero_kwh": 104,
+      "julio_kwh": 173
+    },
+    "fuengirola": {
+      "kwh_kwp": 1694,
+      "irradiacion_kwh_m2": 2162,
+      "enero_kwh": 114,
+      "julio_kwh": 174
+    },
+    "orihuela": {
+      "kwh_kwp": 1649,
+      "irradiacion_kwh_m2": 2136,
+      "enero_kwh": 116,
+      "julio_kwh": 167
+    },
+    "gandia": {
+      "kwh_kwp": 1592,
+      "irradiacion_kwh_m2": 2032,
+      "enero_kwh": 110,
+      "julio_kwh": 166
+    },
+    "pontevedra": {
+      "kwh_kwp": 1346,
+      "irradiacion_kwh_m2": 1705,
+      "enero_kwh": 71,
+      "julio_kwh": 157
+    },
+    "benidorm": {
+      "kwh_kwp": 1635,
+      "irradiacion_kwh_m2": 2086,
+      "enero_kwh": 112,
+      "julio_kwh": 168
+    },
+    "estepona": {
+      "kwh_kwp": 1683,
+      "irradiacion_kwh_m2": 2150,
+      "enero_kwh": 112,
+      "julio_kwh": 175
+    },
+    "molina-de-segura": {
+      "kwh_kwp": 1648,
+      "irradiacion_kwh_m2": 2154,
+      "enero_kwh": 117,
+      "julio_kwh": 167
+    },
+    "benalmadena": {
+      "kwh_kwp": 1684,
+      "irradiacion_kwh_m2": 2142,
+      "enero_kwh": 114,
+      "julio_kwh": 172
+    },
+    "alcala-de-guadaira": {
+      "kwh_kwp": 1667,
+      "irradiacion_kwh_m2": 2197,
+      "enero_kwh": 115,
+      "julio_kwh": 170
+    },
+    "sagunto": {
+      "kwh_kwp": 1591,
+      "irradiacion_kwh_m2": 2048,
+      "enero_kwh": 106,
+      "julio_kwh": 166
+    },
+    "vilanova-i-la-geltru": {
+      "kwh_kwp": 1574,
+      "irradiacion_kwh_m2": 1994,
+      "enero_kwh": 102,
+      "julio_kwh": 168
+    },
+    "torremolinos": {
+      "kwh_kwp": 1660,
+      "irradiacion_kwh_m2": 2138,
+      "enero_kwh": 114,
+      "julio_kwh": 169
+    },
+    "arrecife": {
+      "kwh_kwp": 1776,
+      "irradiacion_kwh_m2": 2230,
+      "enero_kwh": 128,
+      "julio_kwh": 167
+    },
+    "castelldefels": {
+      "kwh_kwp": 1560,
+      "irradiacion_kwh_m2": 1986,
+      "enero_kwh": 99,
+      "julio_kwh": 168
+    },
+    "ferrol": {
+      "kwh_kwp": 1223,
+      "irradiacion_kwh_m2": 1532,
+      "enero_kwh": 58,
+      "julio_kwh": 140
+    },
+    "motril": {
+      "kwh_kwp": 1736,
+      "irradiacion_kwh_m2": 2199,
+      "enero_kwh": 122,
+      "julio_kwh": 169
+    },
+    "eivissa": {
+      "kwh_kwp": 1594,
+      "irradiacion_kwh_m2": 2043,
+      "enero_kwh": 102,
+      "julio_kwh": 169
+    },
+    "san-bartolome-de-tirajana": {
+      "kwh_kwp": 1774,
+      "irradiacion_kwh_m2": 2267,
+      "enero_kwh": 138,
+      "julio_kwh": 170
+    },
+    "calvia": {
+      "kwh_kwp": 1590,
+      "irradiacion_kwh_m2": 2015,
+      "enero_kwh": 99,
+      "julio_kwh": 172
+    },
+    "rincon-de-la-victoria": {
+      "kwh_kwp": 1711,
+      "irradiacion_kwh_m2": 2191,
+      "enero_kwh": 119,
+      "julio_kwh": 171
+    },
+    "manacor": {
+      "kwh_kwp": 1558,
+      "irradiacion_kwh_m2": 1996,
+      "enero_kwh": 97,
+      "julio_kwh": 168
+    },
+    "adeje": {
+      "kwh_kwp": 1521,
+      "irradiacion_kwh_m2": 1982,
+      "enero_kwh": 117,
+      "julio_kwh": 159
+    },
+    "alzira": {
+      "kwh_kwp": 1558,
+      "irradiacion_kwh_m2": 2020,
+      "enero_kwh": 109,
+      "julio_kwh": 161
+    },
+    "denia": {
+      "kwh_kwp": 1582,
+      "irradiacion_kwh_m2": 2018,
+      "enero_kwh": 108,
+      "julio_kwh": 166
+    },
+    "mislata": {
+      "kwh_kwp": 1634,
+      "irradiacion_kwh_m2": 2115,
+      "enero_kwh": 114,
+      "julio_kwh": 166
+    },
+    "santa-eularia-des-riu": {
+      "kwh_kwp": 1594,
+      "irradiacion_kwh_m2": 2043,
+      "enero_kwh": 102,
+      "julio_kwh": 169
+    },
+    "lloret-de-mar": {
+      "kwh_kwp": 1469,
+      "irradiacion_kwh_m2": 1889,
+      "enero_kwh": 92,
+      "julio_kwh": 159
+    },
+    "torre-pacheco": {
+      "kwh_kwp": 1684,
+      "irradiacion_kwh_m2": 2169,
+      "enero_kwh": 116,
+      "julio_kwh": 170
+    },
+    "santa-pola": {
+      "kwh_kwp": 1637,
+      "irradiacion_kwh_m2": 2092,
+      "enero_kwh": 110,
+      "julio_kwh": 169
+    },
+    "llucmajor": {
+      "kwh_kwp": 1568,
+      "irradiacion_kwh_m2": 2005,
+      "enero_kwh": 101,
+      "julio_kwh": 167
+    },
+    "villajoyosa": {
+      "kwh_kwp": 1647,
+      "irradiacion_kwh_m2": 2104,
+      "enero_kwh": 113,
+      "julio_kwh": 170
+    },
+    "vilagarcia-de-arousa": {
+      "kwh_kwp": 1366,
+      "irradiacion_kwh_m2": 1727,
+      "enero_kwh": 71,
+      "julio_kwh": 156
+    },
+    "aguilas": {
+      "kwh_kwp": 1700,
+      "irradiacion_kwh_m2": 2172,
+      "enero_kwh": 116,
+      "julio_kwh": 173
+    },
+    "cambrils": {
+      "kwh_kwp": 1573,
+      "irradiacion_kwh_m2": 2006,
+      "enero_kwh": 103,
+      "julio_kwh": 166
+    },
+    "san-javier": {
+      "kwh_kwp": 1710,
+      "irradiacion_kwh_m2": 2187,
+      "enero_kwh": 117,
+      "julio_kwh": 174
+    },
+    "mazarron": {
+      "kwh_kwp": 1685,
+      "irradiacion_kwh_m2": 2127,
+      "enero_kwh": 116,
+      "julio_kwh": 172
+    },
+    "aldaia": {
+      "kwh_kwp": 1624,
+      "irradiacion_kwh_m2": 2102,
+      "enero_kwh": 113,
+      "julio_kwh": 165
+    },
+    "manises": {
+      "kwh_kwp": 1624,
+      "irradiacion_kwh_m2": 2103,
+      "enero_kwh": 113,
+      "julio_kwh": 165
+    },
+    "ciutadella-de-menorca": {
+      "kwh_kwp": 1574,
+      "irradiacion_kwh_m2": 1982,
+      "enero_kwh": 94,
+      "julio_kwh": 171
+    },
+    "sitges": {
+      "kwh_kwp": 1556,
+      "irradiacion_kwh_m2": 1971,
+      "enero_kwh": 101,
+      "julio_kwh": 166
+    },
+    "xirivella": {
+      "kwh_kwp": 1634,
+      "irradiacion_kwh_m2": 2114,
+      "enero_kwh": 114,
+      "julio_kwh": 166
+    },
+    "salou": {
+      "kwh_kwp": 1573,
+      "irradiacion_kwh_m2": 1990,
+      "enero_kwh": 104,
+      "julio_kwh": 165
+    },
+    "javea": {
+      "kwh_kwp": 1628,
+      "irradiacion_kwh_m2": 2060,
+      "enero_kwh": 108,
+      "julio_kwh": 171
+    },
+    "vinaros": {
+      "kwh_kwp": 1552,
+      "irradiacion_kwh_m2": 1986,
+      "enero_kwh": 101,
+      "julio_kwh": 164
+    },
+    "catarroja": {
+      "kwh_kwp": 1628,
+      "irradiacion_kwh_m2": 2106,
+      "enero_kwh": 113,
+      "julio_kwh": 165
+    },
+    "alaquas": {
+      "kwh_kwp": 1624,
+      "irradiacion_kwh_m2": 2102,
+      "enero_kwh": 113,
+      "julio_kwh": 165
+    },
+    "mao": {
+      "kwh_kwp": 1543,
+      "irradiacion_kwh_m2": 1943,
+      "enero_kwh": 87,
+      "julio_kwh": 172
+    },
+    "sant-antoni-de-portmany": {
+      "kwh_kwp": 1575,
+      "irradiacion_kwh_m2": 2017,
+      "enero_kwh": 103,
+      "julio_kwh": 165
+    },
+    "sueca": {
+      "kwh_kwp": 1600,
+      "irradiacion_kwh_m2": 2068,
+      "enero_kwh": 110,
+      "julio_kwh": 166
+    },
+    "algemesi": {
+      "kwh_kwp": 1584,
+      "irradiacion_kwh_m2": 2056,
+      "enero_kwh": 111,
+      "julio_kwh": 163
+    },
+    "paiporta": {
+      "kwh_kwp": 1625,
+      "irradiacion_kwh_m2": 2103,
+      "enero_kwh": 113,
+      "julio_kwh": 165
+    },
+    "calp": {
+      "kwh_kwp": 1596,
+      "irradiacion_kwh_m2": 2049,
+      "enero_kwh": 109,
+      "julio_kwh": 166
+    },
+    "almunecar": {
+      "kwh_kwp": 1713,
+      "irradiacion_kwh_m2": 2181,
+      "enero_kwh": 115,
+      "julio_kwh": 171
+    },
+    "quart-de-poblet": {
+      "kwh_kwp": 1616,
+      "irradiacion_kwh_m2": 2093,
+      "enero_kwh": 113,
+      "julio_kwh": 164
+    },
+    "cullera": {
+      "kwh_kwp": 1589,
+      "irradiacion_kwh_m2": 2052,
+      "enero_kwh": 109,
+      "julio_kwh": 165
+    },
+    "altea": {
+      "kwh_kwp": 1624,
+      "irradiacion_kwh_m2": 2088,
+      "enero_kwh": 111,
+      "julio_kwh": 168
+    },
+    "pilar-de-la-horadada": {
+      "kwh_kwp": 1671,
+      "irradiacion_kwh_m2": 2115,
+      "enero_kwh": 113,
+      "julio_kwh": 173
+    },
+    "alfafar": {
+      "kwh_kwp": 1616,
+      "irradiacion_kwh_m2": 2071,
+      "enero_kwh": 109,
+      "julio_kwh": 168
+    },
+    "alcudia": {
+      "kwh_kwp": 1508,
+      "irradiacion_kwh_m2": 1930,
+      "enero_kwh": 91,
+      "julio_kwh": 166
+    },
+    "nerja": {
+      "kwh_kwp": 1699,
+      "irradiacion_kwh_m2": 2168,
+      "enero_kwh": 113,
+      "julio_kwh": 172
+    },
+    "mogan": {
+      "kwh_kwp": 1684,
+      "irradiacion_kwh_m2": 2174,
+      "enero_kwh": 117,
+      "julio_kwh": 168
+    },
+    "los-alcazares": {
+      "kwh_kwp": 1650,
+      "irradiacion_kwh_m2": 2086,
+      "enero_kwh": 111,
+      "julio_kwh": 170
+    },
+    "benicassim": {
+      "kwh_kwp": 1573,
+      "irradiacion_kwh_m2": 2019,
+      "enero_kwh": 105,
+      "julio_kwh": 162
+    },
+    "silla": {
+      "kwh_kwp": 1594,
+      "irradiacion_kwh_m2": 2067,
+      "enero_kwh": 109,
+      "julio_kwh": 165
+    },
+    "roses": {
+      "kwh_kwp": 1550,
+      "irradiacion_kwh_m2": 1931,
+      "enero_kwh": 96,
+      "julio_kwh": 169
+    },
+    "guardamar-del-segura": {
+      "kwh_kwp": 1631,
+      "irradiacion_kwh_m2": 2115,
+      "enero_kwh": 111,
+      "julio_kwh": 169
+    },
+    "chiva": {
+      "kwh_kwp": 1597,
+      "irradiacion_kwh_m2": 2069,
+      "enero_kwh": 113,
+      "julio_kwh": 163
+    },
+    "sanxenxo": {
+      "kwh_kwp": 1386,
+      "irradiacion_kwh_m2": 1748,
+      "enero_kwh": 72,
+      "julio_kwh": 159
+    },
+    "albal": {
+      "kwh_kwp": 1594,
+      "irradiacion_kwh_m2": 2068,
+      "enero_kwh": 109,
+      "julio_kwh": 165
+    },
+    "benetusser": {
+      "kwh_kwp": 1616,
+      "irradiacion_kwh_m2": 2072,
+      "enero_kwh": 109,
+      "julio_kwh": 168
+    },
+    "oropesa-del-mar": {
+      "kwh_kwp": 1560,
+      "irradiacion_kwh_m2": 1982,
+      "enero_kwh": 101,
+      "julio_kwh": 163
+    },
+    "picanya": {
+      "kwh_kwp": 1628,
+      "irradiacion_kwh_m2": 2107,
+      "enero_kwh": 113,
+      "julio_kwh": 165
+    },
+    "utiel": {
+      "kwh_kwp": 1650,
+      "irradiacion_kwh_m2": 2119,
+      "enero_kwh": 111,
+      "julio_kwh": 171
+    },
+    "massanassa": {
+      "kwh_kwp": 1616,
+      "irradiacion_kwh_m2": 2071,
+      "enero_kwh": 109,
+      "julio_kwh": 168
+    },
+    "sedavi": {
+      "kwh_kwp": 1615,
+      "irradiacion_kwh_m2": 2072,
+      "enero_kwh": 109,
+      "julio_kwh": 168
+    },
+    "peniscola": {
+      "kwh_kwp": 1536,
+      "irradiacion_kwh_m2": 1985,
+      "enero_kwh": 102,
+      "julio_kwh": 161
+    },
+    "mojacar": {
+      "kwh_kwp": 1651,
+      "irradiacion_kwh_m2": 2104,
+      "enero_kwh": 109,
+      "julio_kwh": 171
+    }
+  }
+}

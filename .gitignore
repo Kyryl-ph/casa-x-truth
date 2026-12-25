@@ -1,0 +1,13 @@
+node_modules/
+.wrangler/
+dist/
+.dev.vars
+.env
+.env.*
+*.log
+tmp/
+captures/
+prototypes/
+!.gitignore
+.tools/
+docs/crecimiento/.imagenes-nanobanana.lock

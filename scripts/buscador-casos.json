@@ -1,0 +1,30 @@
+{
+ "_leeme": "Direcciones de control. La batería completa, con búsquedas reales, no se publica.",
+ "casos": [
+  {
+   "q": "Calle Mayor 5, Madrid",
+   "espera": "ficha",
+   "nota": "control"
+  },
+  {
+   "q": "Carrer de Balmes 100, Barcelona",
+   "espera": "ficha",
+   "nota": "control"
+  },
+  {
+   "q": "Paseo de la Castellana 100 2ª izq Madrid",
+   "espera": "ficha",
+   "nota": "control, piso y puerta"
+  },
+  {
+   "q": "Plaza Mayor 1, Salamanca",
+   "espera": "ficha",
+   "nota": "control"
+  },
+  {
+   "q": "Gran Vía 1, Madrid",
+   "espera": "ficha",
+   "nota": "control"
+  }
+ ]
+}

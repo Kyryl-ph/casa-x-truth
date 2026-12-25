@@ -1,0 +1,62 @@
+/* Ayuda para sacar coordenadas (ventana con vídeo y pasos) */
+.coords-modal {
+  max-width: 560px;
+  width: calc(100% - 24px);
+}
+
+.coords-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 12px;
+}
+
+.coords-tab {
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 0.88rem;
+  background: #fff;
+  color: #0B1220;
+  border: 1px solid #C7D6EA;
+  cursor: pointer;
+}
+
+.coords-tab.is-on {
+  background: #1446A0;
+  border-color: #1446A0;
+  color: #fff;
+}
+
+.coords-video {
+  display: block;
+  width: 100%;
+  max-height: 46vh;
+  background: #0B1220;
+}
+
+.coords-soon {
+  margin: 0;
+  padding: 36px 12px;
+  text-align: center;
+  color: #64748B;
+  background: #F1F5F9;
+  border: 1px dashed #CBD5E1;
+}
+
+.coords-steps {
+  margin: 12px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 6px;
+  color: #1E293B;
+  font-size: 0.95rem;
+}
+
+.coords-example {
+  margin: 12px 0 0;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.coords-modal { max-height: 94vh; overflow-y: auto; }
+.coords-video.is-vertical { width: auto; height: min(58vh, 520px); max-height: none; aspect-ratio: 540 / 1168; margin: 0 auto; }

@@ -1,0 +1,12 @@
+{
+  "name": "eu.casaxtruth/casaxtruth",
+  "title": "Casa × Truth",
+  "description": "Official Spain housing data per address: flood risk, radon, noise, sun, cadastre. No sign-up.",
+  "version": "1.0.0",
+  "websiteUrl": "https://casaxtruth.eu/en/mcp",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://casaxtruth.eu/mcp" }
+  ],
+  "authentication": "none",
+  "contact": "hola@casaxtruth.eu"
+}
